@@ -38,11 +38,7 @@ mvn spring-boot:run
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/saadBr/ang-app.git
-cd ang-app
-npm install
-```
-
+git clone the link
 ### 2. Run the development server
 
 ```bash
